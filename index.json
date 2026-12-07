@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "GA",
+  "name": "Gabon"
+ },
+ "at": "2026-12-07T19:20:51Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 8372,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 8372,
+   "bytes": 589878,
+   "south": -3.9626,
+   "north": 2.396
+  }
+ ],
+ "bytes": 589878,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 1285,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1285,
+    "bytes": 85100,
+    "south": -3.8277,
+    "north": 2.3952
+   }
+  ],
+  "bytes": 85100,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ga",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 1650
+}
